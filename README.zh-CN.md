@@ -1,14 +1,30 @@
 # 王永健 | Yongjian Wang
 
-探索生物启发的智能，也让智能走向真实应用。
-
-我的研究围绕脉冲神经网络、强化学习与科学智能展开，关注网络结构、学习机制与可验证推理之间的联系。我也将这些方法应用于计算病理、生理时序建模和低功耗神经形态计算。
+我研究硬件约束下的神经网络，从用于连续控制的脉冲神经网络，到低精度大语言模型。我也写开源工具，帮研究者核对一次实验里的提升究竟从哪里来。
 
 **人工智能硕士** · 中国科学院大学 / 中国科学院自动化研究所 · 2023–2026
 
 [个人主页](https://yongjian-wang6.github.io/) · [Email](mailto:wangyongjian23@mails.ucas.ac.cn) · [OpenReview](https://openreview.net/profile?id=~Yongjian_Wang3)
 
 [English](README.md)
+
+## 从一个评测问题开始
+
+**[量化模型多答对了一道题，为什么平均准确率反而下降了？](https://github.com/Yongjian-Wang6/paired-eval/blob/main/docs/quantization.md#量化后准确率提高了吗)**
+
+用八道合成题做个实验。每道题等权时，准确率上升 **12.50 个百分点**。每个任务等权时，准确率下降 **8.33 个百分点**。两次计算用的是同一份 CSV。你可以手算，也可以用两条 Python 命令复算，无需 GPU。
+
+## 开源工具
+
+| 你想核对什么 | 从这里开始 |
+| --- | --- |
+| 两个模型是否在同一批题目上比较 | [paired-eval](https://github.com/Yongjian-Wang6/paired-eval) 对齐样本 ID，计算配对差值和不确定性。 |
+| 实验输出与预期不符时，如何恢复并复核 | [Repro Flightdeck](https://github.com/Yongjian-Wang6/repro-flightdeck) 执行实验、独立验证并回放过程。[打开交互演示](https://yongjian-wang6.github.io/repro-flightdeck/) |
+| 训练集与测试集是否重叠 | [split-leakage-audit](https://github.com/Yongjian-Wang6/split-leakage-audit) 按样本、分组和内容指纹检查。 |
+| 允许模型拒答后，错误率如何随覆盖率变化 | [selective-risk-audit](https://github.com/Yongjian-Wang6/selective-risk-audit) 对比不同覆盖率下的预测风险。 |
+| 论文结论对应哪些代码和结果文件 | [paper-evidence-audit](https://github.com/Yongjian-Wang6/paper-evidence-audit) 记录证据路径并校验文件。 |
+
+如果你的评测结果也有反直觉的地方，欢迎[提交一个小型合成示例](https://github.com/Yongjian-Wang6/paired-eval/issues)，附上预期的计算过程。请勿上传私有数据。
 
 ## 论文与研究稿件
 
@@ -42,12 +58,6 @@
   **Yongjian Wang**, Shuxin Zeng.  
   AAAI 2027 · 2026. 已撤回 AAAI 2027 投稿，计划上传 arXiv。
 
-## 开源工具
-
-- [Repro Flightdeck](https://github.com/Yongjian-Wang6/repro-flightdeck) — 可审计的实验智能体原型：执行、恢复输出绑定、独立验证与过程回放。
-- [split-leakage-audit](https://github.com/Yongjian-Wang6/split-leakage-audit) — 离线检查训练、验证与测试集之间的样本、分组和内容重叠。
-- [paired-eval](https://github.com/Yongjian-Wang6/paired-eval) — 严格对齐实验单元的配对比较，输出效应量、Bootstrap 区间与符号翻转检验。
-
 ## 研究与工程
 
 - **让脑拓扑参与连续控制** — 将生物脑拓扑嵌入脉冲神经网络，以 ARS 进化策略优化连接权重，在 MuJoCo 连续控制任务中探索结构与学习的协同。
@@ -57,4 +67,4 @@
 
 ---
 
-最近更新: 2026-10-15
+开源部分更新于 2026-12-25 · 稿件状态沿用 2026-10-15 的记录
