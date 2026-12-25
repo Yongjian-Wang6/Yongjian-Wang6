@@ -26,6 +26,10 @@
 
 如果你的评测结果也有反直觉的地方，欢迎[提交一个小型合成示例](https://github.com/Yongjian-Wang6/paired-eval/issues)，附上预期的计算过程。请勿上传私有数据。
 
+## 个人项目
+
+**[日常 · Daybook](https://yongjian-wang6.github.io/daybook/)**  把清单、习惯、随手记和阅读收藏放在一页。打开就是一份空白看板，无需登录，记录保存在你的浏览器里。
+
 ## 论文与研究稿件
 
 ### 已发表

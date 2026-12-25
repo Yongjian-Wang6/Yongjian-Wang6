@@ -26,6 +26,10 @@ On eight synthetic questions, it gains **12.50 percentage points** when every qu
 
 If you have an evaluation case that gives a surprising result, [share a small synthetic example](https://github.com/Yongjian-Wang6/paired-eval/issues) with the expected calculation. Please keep private data out of public issues.
 
+## Personal projects
+
+**[Daybook](https://yongjian-wang6.github.io/daybook/)**  A small personal planner for tasks, habits, notes and reading links. Try the blank Chinese-language template without an account. Your entries stay in your browser.
+
 ## Publications & manuscripts
 
 ### Published
