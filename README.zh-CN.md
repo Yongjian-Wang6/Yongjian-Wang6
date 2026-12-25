@@ -8,7 +8,11 @@
 
 [English](README.md)
 
-## 从一个评测问题开始
+## [大永聊 AI](https://yongjian-wang6.github.io/dayongliaoai/) · 先猜一下，再跑一遍
+
+[多问两个邻居，判断就更准吗？](https://yongjian-wang6.github.io/dayongliaoai/#knn) 换一组点，看看最近的 1 票能不能赢过 3 票。再试试[拖动任务权重](https://yongjian-wang6.github.io/dayongliaoai/#weights)，找到两个模型打平的那一刻。每期都能在浏览器里自己验证。
+
+### 用代码复算
 
 **[量化模型多答对了一道题，为什么平均准确率反而下降了？](https://github.com/Yongjian-Wang6/paired-eval/blob/main/docs/quantization.md#量化后准确率提高了吗)**
 

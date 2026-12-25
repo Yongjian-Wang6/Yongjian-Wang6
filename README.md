@@ -8,7 +8,11 @@ I study how neural networks learn under hardware constraints, from spiking netwo
 
 [中文](README.zh-CN.md)
 
-## Try a research question
+## [大永聊 AI · Hands-on AI](https://yongjian-wang6.github.io/dayongliaoai/)
+
+Can one neighbor beat a majority of three? [Try the nearest-neighbor experiment](https://yongjian-wang6.github.io/dayongliaoai/#knn), then [change the task weights](https://yongjian-wang6.github.io/dayongliaoai/#weights) until two models tie. Both experiments run in your browser, with explanations in Chinese.
+
+### Reproduce the second experiment in Python
 
 **[Can a quantized model get more answers right and still score lower?](https://github.com/Yongjian-Wang6/paired-eval/blob/main/docs/quantization.md)**
 
